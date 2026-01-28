@@ -1,0 +1,8 @@
+# Unit tests - Snelle, geïsoleerde tests
+#
+# Test vooral:
+# - Domain logica
+# - Pure functies
+# - Business rules
+#
+# Geen externe dependencies (DB, APIs) - gebruik mocks indien nodig

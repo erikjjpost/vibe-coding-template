@@ -1,0 +1,52 @@
+# Quality gates - meer uitgebreide checks
+# Activeer wanneer basis CI stabiel draait
+
+name: Quality
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  # Security scanning
+  security:
+    name: Security Scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # === PYTHON ===
+      # - name: Run Bandit
+      #   uses: mdegis/bandit-action@v1
+      #   with:
+      #     path: "src/"
+
+      # === NODE ===
+      # - name: Run npm audit
+      #   run: npm audit --audit-level=high
+
+      # === GENERAL ===
+      # - name: Run Trivy
+      #   uses: aquasecurity/trivy-action@master
+      #   with:
+      #     scan-type: 'fs'
+      #     scan-ref: '.'
+
+  # Dependency review (nieuwe dependencies)
+  dependency-review:
+    name: Dependency Review
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependency Review
+        uses: actions/dependency-review-action@v4
+
+  # Coverage thresholds
+  # coverage:
+  #   name: Coverage Check
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     # Voeg coverage check toe met minimale threshold
+  #     # Voorbeeld: fail als coverage < 80%

@@ -1,0 +1,12 @@
+# Domain laag - Pure business logica
+#
+# Dit bevat:
+# - Entiteiten en value objects
+# - Business rules en validaties
+# - Domain events
+# - Interfaces (ports) voor externe services
+#
+# REGELS:
+# - Geen imports van andere lagen
+# - Geen framework dependencies
+# - Geen I/O operaties

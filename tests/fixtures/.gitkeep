@@ -1,0 +1,6 @@
+# Test fixtures - Testdata en helpers
+#
+# Bevat:
+# - Sample data (JSON, etc.)
+# - Factory functies
+# - Shared test utilities

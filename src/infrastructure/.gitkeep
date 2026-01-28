@@ -1,0 +1,11 @@
+# Infrastructure laag - Externe systemen
+#
+# Dit bevat:
+# - Database repositories
+# - External API clients
+# - File system operaties
+# - Caching implementaties
+#
+# REGELS:
+# - Implementeert interfaces uit domain
+# - Mag domain en application importeren

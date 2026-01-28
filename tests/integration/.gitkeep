@@ -1,0 +1,8 @@
+# Integration tests - Tests met echte dependencies
+#
+# Test:
+# - Database operaties
+# - External API integraties
+# - End-to-end flows
+#
+# Gebruik test containers of test databases

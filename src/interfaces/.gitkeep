@@ -1,0 +1,12 @@
+# Interfaces laag - Externe toegangspunten
+#
+# Dit bevat:
+# - HTTP handlers/controllers
+# - CLI commands
+# - Event handlers
+# - GraphQL resolvers
+#
+# REGELS:
+# - Mag application importeren
+# - Doet alleen: input parsing, service aanroep, output formatting
+# - Geen business logica

@@ -1,0 +1,11 @@
+# Application laag - Use cases en orchestratie
+#
+# Dit bevat:
+# - Use case implementaties
+# - Application services
+# - DTOs voor input/output
+#
+# REGELS:
+# - Mag domain importeren
+# - Mag NIET infrastructure direct importeren (alleen via interfaces)
+# - Bevat geen business logica
